@@ -1,0 +1,81 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tom Cat Body (회색 몸체) -->
+  <ellipse cx="100" cy="135" rx="45" ry="30" fill="#8B8680" stroke="#696969" stroke-width="2"/>
+
+  <!-- Tom Cat Head (더 큰 회색 머리) -->
+  <ellipse cx="100" cy="85" rx="45" ry="38" fill="#8B8680" stroke="#696969" stroke-width="2"/>
+
+  <!-- 얼굴 흰색 부분 -->
+  <ellipse cx="100" cy="90" rx="35" ry="28" fill="#FFFAF0"/>
+
+  <!-- Tom's 특징적인 귀 (뾰족하고 큰 귀) -->
+  <path d="M65 60 L68 25 L85 55 Z" fill="#8B8680" stroke="#696969" stroke-width="2"/>
+  <path d="M115 55 L132 25 L135 60 Z" fill="#8B8680" stroke="#696969" stroke-width="2"/>
+
+  <!-- 귀 안쪽 핑크 -->
+  <path d="M70 55 L72 35 L80 52 Z" fill="#FFB6C1"/>
+  <path d="M120 52 L128 35 L130 55 Z" fill="#FFB6C1"/>
+
+  <!-- Tom의 특징적인 큰 눈 (더 크고 표현력 있는) -->
+  <ellipse cx="88" cy="80" rx="12" ry="15" fill="#FFF" stroke="#000" stroke-width="1"/>
+  <ellipse cx="112" cy="80" rx="12" ry="15" fill="#FFF" stroke="#000" stroke-width="1"/>
+
+  <!-- 눈동자 -->
+  <circle cx="88" cy="82" r="8" fill="#000"/>
+  <circle cx="112" cy="82" r="8" fill="#000"/>
+
+  <!-- 눈 하이라이트 -->
+  <ellipse cx="90" cy="78" rx="3" ry="4" fill="#FFF"/>
+  <ellipse cx="114" cy="78" rx="3" ry="4" fill="#FFF"/>
+
+  <!-- Tom's 특징적인 분홍 코 (삼각형) -->
+  <path d="M100 90 L95 95 L105 95 Z" fill="#FF69B4"/>
+
+  <!-- 입 (Tom 스타일의 미소) -->
+  <path d="M100 98 Q93 103 85 100" stroke="#000" stroke-width="2" fill="none"/>
+  <path d="M100 98 Q107 103 115 100" stroke="#000" stroke-width="2" fill="none"/>
+
+  <!-- 턱 라인 -->
+  <path d="M85 100 Q100 110 115 100" stroke="#696969" stroke-width="1" fill="none"/>
+
+  <!-- Tom의 긴 수염 -->
+  <line x1="60" y1="85" x2="35" y2="80" stroke="#000" stroke-width="2"/>
+  <line x1="60" y1="90" x2="35" y2="90" stroke="#000" stroke-width="2"/>
+  <line x1="60" y1="95" x2="35" y2="100" stroke="#000" stroke-width="2"/>
+
+  <line x1="140" y1="85" x2="165" y2="80" stroke="#000" stroke-width="2"/>
+  <line x1="140" y1="90" x2="165" y2="90" stroke="#000" stroke-width="2"/>
+  <line x1="140" y1="95" x2="165" y2="100" stroke="#000" stroke-width="2"/>
+
+  <!-- Tom의 특징적인 긴 꼬리 (더 S자 곡선) -->
+  <path d="M145 135 Q165 125 160 105 Q155 85 170 75 Q180 65 175 50"
+        stroke="#8B8680" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+  <!-- 꼬리 끝 -->
+  <circle cx="175" cy="50" r="5" fill="#8B8680"/>
+
+  <!-- Tom의 발 (4개 발가락) -->
+  <ellipse cx="78" cy="160" rx="10" ry="8" fill="#8B8680"/>
+  <ellipse cx="122" cy="160" rx="10" ry="8" fill="#8B8680"/>
+  <ellipse cx="85" cy="168" rx="8" ry="6" fill="#8B8680"/>
+  <ellipse cx="115" cy="168" rx="8" ry="6" fill="#8B8680"/>
+
+  <!-- 발가락 -->
+  <circle cx="73" cy="158" r="2" fill="#696969"/>
+  <circle cx="78" cy="156" r="2" fill="#696969"/>
+  <circle cx="83" cy="158" r="2" fill="#696969"/>
+  <circle cx="117" cy="158" r="2" fill="#696969"/>
+  <circle cx="122" cy="156" r="2" fill="#696969"/>
+  <circle cx="127" cy="158" r="2" fill="#696969"/>
+
+  <!-- 뒷발 발가락 -->
+  <circle cx="80" cy="166" r="2" fill="#696969"/>
+  <circle cx="85" cy="164" r="2" fill="#696969"/>
+  <circle cx="90" cy="166" r="2" fill="#696969"/>
+  <circle cx="110" cy="166" r="2" fill="#696969"/>
+  <circle cx="115" cy="164" r="2" fill="#696969"/>
+  <circle cx="120" cy="166" r="2" fill="#696969"/>
+
+  <!-- Tom의 특징적인 목 부분 흰색 -->
+  <ellipse cx="100" cy="115" rx="25" ry="12" fill="#FFFAF0"/>
+</svg>
